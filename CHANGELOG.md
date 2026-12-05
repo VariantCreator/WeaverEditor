@@ -1,3 +1,7 @@
+# 1.4.2
+
+* Updated for Valheim 1.0.32.
+
 # 1.4.1
 
 * Fixed vendors and travel.
